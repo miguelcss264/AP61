@@ -5,7 +5,6 @@ class Average {
     }
 }
 
-// Ejemplo:
 $avg = new Average();
 echo "Promedio: " . $avg->calcularPromedio(4, 6, 8);
 ?>

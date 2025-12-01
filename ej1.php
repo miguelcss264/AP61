@@ -20,7 +20,6 @@ class Triangle {
     }
 }
 
-// Ejemplo:
 $tri = new Triangle(3, 4, 5);
 echo "Perímetro: ".$tri->getPerimeter()."<br>";
 echo "Área: ".$tri->getArea();
